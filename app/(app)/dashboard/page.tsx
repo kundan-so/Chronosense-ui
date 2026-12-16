@@ -19,14 +19,14 @@ import {
 import { attendanceTrend, cameras, engagementByClass } from "@/lib/mock/data"
 
 const attendanceConfig = {
-  present: { label: "Present %", color: "var(--chart-1)" },
-  late: { label: "Late %", color: "var(--chart-3)" },
+  present: { label: "Present %", color: "var(--series-1)" },
+  late: { label: "Late %", color: "var(--series-4)" },
 } satisfies ChartConfig
 
 const engagementConfig = {
-  excited: { label: "Excited", color: "var(--chart-1)" },
-  neutral: { label: "Neutral", color: "var(--chart-2)" },
-  bored: { label: "Bored", color: "var(--chart-4)" },
+  excited: { label: "Excited", color: "var(--series-3)" },
+  neutral: { label: "Neutral", color: "var(--series-1)" },
+  bored: { label: "Bored", color: "var(--series-2)" },
 } satisfies ChartConfig
 
 export default function DashboardPage() {
