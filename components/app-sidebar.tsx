@@ -21,7 +21,6 @@ import { useStore } from "@/components/providers/app-store"
 import {
   Sidebar,
   SidebarContent,
-  SidebarFooter,
   SidebarGroup,
   SidebarGroupContent,
   SidebarGroupLabel,
@@ -111,9 +110,6 @@ export function AppSidebar() {
           )
         })}
       </SidebarContent>
-      <SidebarFooter className="px-4 pb-4 text-xs text-muted-foreground group-data-[collapsible=icon]:hidden">
-        Wireframe build · mock data
-      </SidebarFooter>
       <SidebarRail />
     </Sidebar>
   )
